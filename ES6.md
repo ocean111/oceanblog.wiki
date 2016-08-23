@@ -73,16 +73,16 @@ const 声明一个只读常量,不能改变值
 
 全局对象的属性  global 对象的属性 全局变量逐步与全局对象 属性脱钩
 
-var a = 1;
+	var a = 1;
 
 // 如果在node的repl环境，可以写成global.a
 // 或者采用通用的方法 this.a
 
-windwow.a // 1
+	windwow.a // 1
 	
-let b = 1;
+	let b = 1;
 
-window.b // undefined  
+	window.b // undefined  
 	
 //全局对象与全局变量区分开
 
