@@ -1,9 +1,9 @@
 var a = [];
-for ( var i=0;i<10;i++){
+{for ( var i=0;i<10;i++){
 	a[i] = function(){
 		console.log(i);
 	};
-}
+}}
 //新值覆盖旧值，最后输出的最后i
 
 let bar = 2;
