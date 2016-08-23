@@ -1,5 +1,5 @@
-var a = [];
-for ( var i=0;i<10;i++){
+	var a = [];
+	for ( var i=0;i<10;i++){
     a[i] = function(){
 	console.log(i);
     };
@@ -7,15 +7,15 @@ for ( var i=0;i<10;i++){
 
 //新值覆盖旧值，最后输出的最后i
 
-let bar = 2;
+	let bar = 2;
 
 //形成封闭式作用域
 
-var tm = 123;
-if(true){
+	var tm = 123;
+	if(true){
 	tm = 'ajkljfd';
 	let tm;
-}
+	}
 
 // let 在这之前 未声明进入暂时性假死状态
 
@@ -23,33 +23,33 @@ if(true){
 
 // let 不允许在相同作用域内，重复声明一个变量
 
-function(){
-	let a = 10;
-}
+	function(){
+		let a = 10;
+	}
 
-function(){
-	let a = 13;
-}
+	function(){
+		let a = 13;
+	}
 
 //全局作用域 和 函数作用域 no 块级作用域 变量提升进行覆盖 场景1
 
-var tmp = new Date();
+	var tmp = new Date();
 
-function show  (){
-	if(false)
-		var tmp = 123;
+	function show  (){
+		if(false)
+			var tmp = 123;
+		}
 	}
-}
 
 	show(); //变量提升 进行覆盖
 
 //场景2
 
-var s = '4545';
+	var s = '4545';
 
-for(var i=0;i<s.length;i++){
-	console.log(s[i]);
-}
+	for(var i=0;i<s.length;i++){
+		console.log(s[i]);
+	}
 
 //当for遍历 之后  没有消失 泄露成了全局变量.
 
